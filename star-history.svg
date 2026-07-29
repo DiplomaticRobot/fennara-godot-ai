@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="360" viewBox="0 0 700 360" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub star history for fennaraOfficial/fennara-godot-ai</title>
+  <desc id="desc">fennaraOfficial/fennara-godot-ai grew from 1 star on 2026-06-01 to 236 stars on 2026-07-29.</desc>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --grid: #d8dee4;
+      --accent: #8250df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --text: #f0f6fc;
+        --muted: #9198a1;
+        --border: #30363d;
+        --grid: #21262d;
+        --accent: #a371f7;
+      }
+    }
+    text { fill: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 400; }
+    .surface { fill: var(--bg); stroke: var(--border); }
+    .repo { font-size: 12px; font-weight: 500; }
+    .descriptor, .updated, .axes text { fill: var(--muted); }
+    .descriptor, .updated { font-size: 11px; }
+    .axes text { font-size: 10px; }
+    .axes line { stroke: var(--grid); stroke-width: 1; }
+    .area { fill: var(--accent); opacity: 0.07; }
+    .curve { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .endpoint { fill: var(--accent); }
+    .current { font-size: 12px; font-weight: 500; }
+  </style>
+  <rect class="surface" x="1" y="1" width="698" height="358" rx="14"/>
+  <text class="repo" x="36" y="42">fennaraOfficial/fennara-godot-ai</text>
+  <text class="descriptor" x="664" y="42" text-anchor="end">GitHub stars over time</text>
+  <g class="axes">
+    <line x1="62" x2="664" y1="292" y2="292"/>
+    <text x="52" y="295" text-anchor="end">0</text>
+    <line x1="62" x2="664" y1="248.8" y2="248.8"/>
+    <text x="52" y="251.8" text-anchor="end">50</text>
+    <line x1="62" x2="664" y1="205.6" y2="205.6"/>
+    <text x="52" y="208.6" text-anchor="end">100</text>
+    <line x1="62" x2="664" y1="162.4" y2="162.4"/>
+    <text x="52" y="165.4" text-anchor="end">150</text>
+    <line x1="62" x2="664" y1="119.2" y2="119.2"/>
+    <text x="52" y="122.2" text-anchor="end">200</text>
+    <line x1="62" x2="664" y1="76" y2="76"/>
+    <text x="52" y="79" text-anchor="end">250</text>
+    <text x="62" y="314" text-anchor="start">Jun 2026</text>
+    <text x="373.4" y="314" text-anchor="middle">Jul</text>
+  </g>
+  <path class="area" d="M 62 291.1 L 103.5 288.5 L 186.6 287.7 L 196.9 286.8 L 207.3 286 L 217.7 285.1 L 248.8 281.6 L 269.6 280.8 L 280 279 L 290.3 263.5 L 300.7 258.3 L 311.1 257.4 L 321.5 235.8 L 331.9 211.6 L 342.2 199.6 L 352.6 184 L 363 178 L 373.4 165 L 383.8 159.8 L 394.1 143.4 L 404.5 134.8 L 414.9 131.3 L 425.3 128.7 L 435.7 125.2 L 446 120.9 L 456.4 118.3 L 466.8 114.9 L 477.2 114 L 487.6 113.2 L 497.9 110.6 L 508.3 108.8 L 518.7 106.2 L 529.1 104.5 L 539.4 99.3 L 560.2 98.5 L 570.6 96.7 L 591.3 95.9 L 601.7 95 L 622.5 93.3 L 632.9 90.7 L 643.2 89 L 653.6 88.1 L 664 88.1 L 664 292 L 62 292 Z"/>
+  <path class="curve" d="M 62 291.1 L 103.5 288.5 L 186.6 287.7 L 196.9 286.8 L 207.3 286 L 217.7 285.1 L 248.8 281.6 L 269.6 280.8 L 280 279 L 290.3 263.5 L 300.7 258.3 L 311.1 257.4 L 321.5 235.8 L 331.9 211.6 L 342.2 199.6 L 352.6 184 L 363 178 L 373.4 165 L 383.8 159.8 L 394.1 143.4 L 404.5 134.8 L 414.9 131.3 L 425.3 128.7 L 435.7 125.2 L 446 120.9 L 456.4 118.3 L 466.8 114.9 L 477.2 114 L 487.6 113.2 L 497.9 110.6 L 508.3 108.8 L 518.7 106.2 L 529.1 104.5 L 539.4 99.3 L 560.2 98.5 L 570.6 96.7 L 591.3 95.9 L 601.7 95 L 622.5 93.3 L 632.9 90.7 L 643.2 89 L 653.6 88.1 L 664 88.1"/>
+  <circle class="endpoint" cx="664" cy="88.1" r="4"/>
+  <text class="current" x="654" y="78.1" text-anchor="end">236 stars</text>
+  <text class="updated" x="664" y="334" text-anchor="end">updated 2026-07-29</text>
+</svg>
